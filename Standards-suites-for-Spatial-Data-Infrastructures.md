@@ -1,7 +1,7 @@
 Welcome to the standards-suites-SDI wiki!
 > Someone left the cake out in the rain | I don't think that I can take it | 'Cause it took so long to bake it | And I'll never have that recipe again | Oh no!
 
-- McArthur Park, by Jimmy Webb
+McArthur Park, by Jimmy Webb
 
 Editor: Julie Binder Maitra, +1-703-648-4627 (-5 h UTC/GMT), jmaitra [at] usgs.gov
 # Summary
@@ -38,9 +38,9 @@ Enhancements include:
 # Problem statement
 SDI initiatives worldwide implement a variety of international standards for data and service discovery, data access, visualization, and analysis. Use of different combinations and/or versions of these standards limits interoperability between systems and initiatives. Guidance on best practices and approaches to solving these interoperability issues is critical to defining and implementing an SDI.
 This document seeks to answer the following questions: 
-•	What standards make up the SDI standards baseline?
-•	Which versions of core standards should be cited in the SDI standards baseline?
-•	What tests shall be performed to make sure that software is compliant with standards? 
+* What standards make up the SDI standards baseline?
+* Which versions of core standards should be cited in the SDI standards baseline?
+* What tests shall be performed to make sure that software is compliant with standards? 
 # Scope and objectives
 This white paper identifies compatible mature geospatial standards that allow maximum technical interoperability based on general evaluation criteria. It calls this set the SDI Standards Baseline.  It also identifies supplemental standards for the SDI standards baseline.  Lastly,  it identifies candidate standards for future SDI deployments or enhancements.
 # Background and rationale
