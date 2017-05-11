@@ -1,11 +1,6 @@
 Welcome to the standards-suites-SDI wiki!
-> Standards Suites for Spatial Data Infrastructures
-> Someone left the cake out in the rain
-> I don't think that I can take it
-> 'Cause it took so long to bake it
-> And I'll never have that recipe again
-> Oh no!
-McArthur Park, by Jimmy Webb
+> Someone left the cake out in the rain | > I don't think that I can take it |'Cause it took so long to bake it | And I'll never have that recipe again | Oh no!
+- McArthur Park, by Jimmy Webb
 
 Editor: Julie Binder Maitra, +1-703-648-4627 (-5 h UTC/GMT), jmaitra [at] usgs.gov
 # Summary
@@ -18,7 +13,7 @@ For over 30 years, SDI activities have progressed at the local, regional, nation
 
 > The term “Spatial Data Infrastructure” (SDI) is often used to denote the relevant base collection of technologies, policies and institutional arrangements that facilitate the availability of and access to spatial data. The SDI provides a basis for spatial data discovery, evaluation, and application for users and providers within all levels of government, the commercial sector, the non-profit sector, academia, and by citizens in general.
 
-Based on the y, initial investment in using SDIs add value and reduce life cycle management costs  (NASA, 2005). 
+Based on the [Geospatial Interoperability Return on Investment Study (NASA, 2005)](http://www.ec-gis.org/sdi/ws/costbenefit2006/reference/ROI_Study.pdf), initial investment in using SDIs add value and reduce life cycle management costs. 
 
 Many SDI activities operate as independent application “silos” with little or no interoperability between them. The technical framework for an SDI, which includes effective use of standards, enables interoperability for access to and exchange of geospatial resources. Interoperability across SDIs requires consensus on which standards are used, what version of a given standard is used, what compliance tests are passed, etc. Without consensus, severe limits are imposed on our ability to implement SDIs.
 
