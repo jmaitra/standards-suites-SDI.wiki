@@ -67,34 +67,44 @@ Given the number and versions of geospatial standards, definition of an SDI stan
 * Stability and conformance
 * Core or supplemental status
 ## Open standards
-The OGC defines Open Standards  as standards that are:
+The OGC defines [open standards](https://wiki.osgeo.org/wiki/Open_Source_and_Open_Standards#Open_Standards) as standards that are:
 * Freely and publicly available – available free of charge, with no license fees, and unencumbered by patents and other intellectual property.
 * Nondiscriminatory – available to anyone and any organization, anytime, anywhere with no restrictions.
 * Vendor neutral - in terms of their content and implementation concept. Open standards do not favor any vendor over another.
-* Data neutral – independent of any data storage model or format .
+* Data neutral – independent of any data storage model or format.  NOTE While the selection of data formats is outside the scope of this white paper, open data formats are preferred.
 * Defined, documented, and approved by a formal, member driven consensus process no single entity controls the standard.
 ## Evidence of implementation
 Many factors come into play when considering the adoption of a standard. Factors include simplicity of the standard, market need, availability of educational materials and tools, and policy guidance. Stability and maturity of a standard are equally necessary.
+
 Software solutions and documentation (publications, how-to guides, and workbooks) help identify mature standards. The OGC web site lists products that have implemented OGC standards. Evidence of implementation helps determine which standards and versions need to be included in the SDI standards baseline. This approach focuses on reducing costs and risks while increasing value by leveraging existing services and implementations.
-Dependencies
-Standards often have dependencies on other standards. The latest version of a standard might not work with other standards.  
+
+## Dependencies
+Standards often have dependencies on other standards. The latest version of a standard might not work with other standards.
+  
 Dependencies on other standards that are not mature or widely adopted may cause problems with interoperability. Minimizing the number of dependencies can facilitate migration to newer versions of standards, as related standards may evolve on an independent schedule.
-Stability and conformance
+## Stability and conformance
 Implementation of technical standards to ensure interoperability requires that implementations be assessed or tested for conformance or compliance against the standards. Availability of tests — testing service, assessment methodology, model assertions, or testing software — promotes adoption of interoperable solutions.
+
 Compliance testing determines that product implementation of a particular standard complies with all mandatory elements specified in the standard and that these elements operate as described. Successfully completion of compliance testing enables software developers to be licensed to use a trademark or certification mark, which can inform users that the product complies with specific standards and has passed compliance testing for those standards.
+
 Availability of compliance tests for a standard is a sign of stability of a standard. It reduces risk and enhances interoperability among and between SDIs, and hence is an important criterion in considering the inclusion of the standard in a coordinated suite of SDI standards.
-Core or supplemental status
+
+## Core or supplemental status
 Core standards should be viewed as widely implemented standards that provide baseline functionality in an SDI. An SDI standards baseline is the primary reference for core standards.
+
 Supplemental standards may not be required for SDI implementation, but they may identify optional, well-known capabilities.
-Internet and IT standards
-Section 6.1, General IT and Internet Standards, of the companion document  to the UN-GGIM Guide to the Role of Standards in Geospatial Information Management identifies “foundational” standards that are generally required to implement web or internet based solutions.  Not all standards listed in Section 6.1 are required for implementation, but they may be required or expected to be present in a community’s operating environment.   Most OGC standards reference one or more of these foundational standards. 
+
+# Internet and IT standards
+Section 6.1, General IT and Internet Standards, of the [companion document  to the UN-GGIM Guide to the Role of Standards in Geospatial Information Management](http://ggim.un.org/docs/Standards Guide for UNGGIM - Final.pdf) identifies “foundational” standards that are generally required to implement web or internet based solutions.  Not all standards listed in Section 6.1 are required for implementation, but they may be required or expected to be present in a community’s operating environment.   Most OGC standards reference one or more of these foundational standards.
+ 
 Annex B identifies organizations that make the Internet and World Wide Web work together.
-SDI standards baseline
-Table 2 lists core standards for the SDI baseline.   
+
+# SDI standards baseline
 Implementation specifications tell software developers how to express information or requests on the World Wide Web.  Two kinds of implementation standards may apply:
-•	Information transfer standards 
-•	Service invocation standards 
-This standards classification is adapted from the Geospatial Interoperability Reference Model (GIRM). .  The GIRM classifies information transfer and service invocation standards as implementation specifications. 
+* Information transfer standards 
+* Service invocation standards 
+
+This standards classification is adapted from the Geospatial Interoperability Reference Model (GIRM). The GIRM classifies information transfer and service invocation standards as implementation specifications. 
 Table 1 identifies information transfer standards, while Table [insert] identifies service invocation standards in the SDI standards baseline
 Information viewpoint
 Information transfer standards
