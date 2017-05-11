@@ -53,16 +53,19 @@ Standards evolve, based on factors such as new requirements, new technical trend
 ## Global compatibility
 Through identification of an SDI standards baseline, software that supports one SDI can be readily deployed for another SDI. This broadens the market reach of solution providers and reduces the cost of software development through targeted support of specific standard versions.
 # Standards considered
-Geospatial standards are primarily developed by the International Organization for Standardization (ISO) Technical Committee 211 (TC 211), Geographic information/Geomatics  and the Open Geospatial Consortium (OGC) . Geospatial standards development has advanced in context of the World Wide Web and its emerging standards and infrastructure. 
-Geospatial standards often depend on standards such as those of the World Wide Web Consortium (W3C)  and the Organization for the Advancement of Structured Information Standards (OASIS) , which develops e-business standards. 
+Geospatial standards are primarily developed by the International Organization for Standardization (ISO) Technical Committee 211, Geographic information/Geomatics ([ISO/TC 211](https://committee.iso.org/tc211)) and the Open Geospatial Consortium ([OGC](http://www.opengeospatial.org/)). Geospatial standards development has advanced in context of the World Wide Web and its emerging standards and infrastructure.
+ 
+Geospatial standards often depend on standards such as those of the World Wide Web Consortium ([W3C](http://www.w3c.org))  and the Organization for the Advancement of Structured Information Standards ([OASIS](https://www.oasis-open.org/)) , which develops e-business standards.
+ 
 Identification of an SDI standards baseline is already a practice in SDI contexts. An SDI standards baseline allows for provider-operated services and data to be discovered, visualized, and accessed by Web browsers and software applications.
-General evaluation criteria
+
+# General evaluation criteria
 Given the number and versions of geospatial standards, definition of an SDI standards baseline reduces risk and enhances interoperability among SDIs. Inclusion of a standard in an SDI is based on the following criteria:
-•	Open standards
-•	Evidence of implementation
-•	Dependencies
-•	Stability and conformance
-•	Core or supplemental status
+* Open standards
+* Evidence of implementation
+* Dependencies
+* Stability and conformance
+* Core or supplemental status
 Open standards
 The OGC defines Open Standards  as standards that are:
 •	Freely and publicly available – available free of charge, with no license fees, and unencumbered by patents and other intellectual property.
