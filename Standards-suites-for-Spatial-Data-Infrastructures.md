@@ -14,7 +14,7 @@ Successful implementation of Internet-based spatial data infrastructures (SDI) r
 This white paper is designed to facilitate description and acquisition of compatible technology for SDIs worldwide, from local to regional to national to transnational to global. 
  
 # Introduction
-For over 30 years, SDI activities have progressed at the local, regional, national, transnational, and global levels. Spatial data infrastructures are the realization of technical and human efforts to coordinate and provide geospatial information and services for multiple purposes. The SDI Cookbook (2004)  describes SDIs as follows:
+For over 30 years, SDI activities have progressed at the local, regional, national, transnational, and global levels. Spatial data infrastructures are the realization of technical and human efforts to coordinate and provide geospatial information and services for multiple purposes. [The SDI Cookbook (2004)](http://gsdiassociation.org/images/publications/cookbooks/SDI_Cookbook_GSDI_2004_ver2.pdf)  describes SDIs as follows:
 
 > The term “Spatial Data Infrastructure” (SDI) is often used to denote the relevant base collection of technologies, policies and institutional arrangements that facilitate the availability of and access to spatial data. The SDI provides a basis for spatial data discovery, evaluation, and application for users and providers within all levels of government, the commercial sector, the non-profit sector, academia, and by citizens in general.
 
