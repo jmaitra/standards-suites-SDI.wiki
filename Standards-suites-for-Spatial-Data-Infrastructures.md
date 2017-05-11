@@ -116,8 +116,8 @@ This standards classification is adapted from the Geospatial Interoperability Re
 * Web Map Context (WMC) 1.1
 * GeoPackage
 
-## Computation viewpoint
-## Service invocation standards
+**Computation viewpoint**
+**Service invocation standards**
 * OGC Catalogue Service 2.0.2 HTTP protocol binding (CS-W) ISO Metadata Profile
 * OGC Web Processing Sevices (WPS) 1.0 + corrigenda
 * OGC Web Feature Service (WFS) 2.0/ISO 19142:2010
@@ -126,7 +126,7 @@ This standards classification is adapted from the Geospatial Interoperability Re
 
 Information transfer and service invocation standards are intertwined.  Information content isn't useful without services to transmit and use it; conversely, invoking a service requires that underlying information be available and clear in its meeting.
 
-Information transfer standards
+## Information transfer standards
 Information transfer standards define content of geospatial information or its encoding for transfer between different processing systems.  In GIRM parlance, this is the information viewpoint.  information transfer standards described below rely on the Extensible Markup Language (XML) , an open, machine-readable data format. 
 Core standards 
 ISO 19115/TS 19139 metadata standards
