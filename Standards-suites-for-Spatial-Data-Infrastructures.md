@@ -18,7 +18,7 @@ For over 30 years, SDI activities have progressed at the local, regional, nation
 
 > The term “Spatial Data Infrastructure” (SDI) is often used to denote the relevant base collection of technologies, policies and institutional arrangements that facilitate the availability of and access to spatial data. The SDI provides a basis for spatial data discovery, evaluation, and application for users and providers within all levels of government, the commercial sector, the non-profit sector, academia, and by citizens in general.
 
-Based on the Geospatial Interoperability Return on Investment Study, initial investment in using SDIs add value and reduce life cycle management costs  (NASA, 2005). 
+Based on the y, initial investment in using SDIs add value and reduce life cycle management costs  (NASA, 2005). 
 
 Many SDI activities operate as independent application “silos” with little or no interoperability between them. The technical framework for an SDI, which includes effective use of standards, enables interoperability for access to and exchange of geospatial resources. Interoperability across SDIs requires consensus on which standards are used, what version of a given standard is used, what compliance tests are passed, etc. Without consensus, severe limits are imposed on our ability to implement SDIs.
 
