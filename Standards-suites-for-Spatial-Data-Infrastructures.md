@@ -105,28 +105,27 @@ Implementation specifications tell software developers how to express informatio
 * Service invocation standards 
 
 This standards classification is adapted from the Geospatial Interoperability Reference Model (GIRM). The GIRM classifies information transfer and service invocation standards as implementation specifications. 
-Table 1 identifies information transfer standards, while Table [insert] identifies service invocation standards in the SDI standards baseline
-Information viewpoint
-Information transfer standards
-ISO 19115/ISO 19139
-OGC Geography Markup Language (GML) 3.2.1
-OGC KML 2.2
-OGC Filter Encoding (FE) 2.0
-GeoRSS-Simple, GeoRSS GML
-Web Map Context (WMC) 1.1
-GeoPackage
-Table 1 - Information transfer standards
-Computation viewpoint
-Service invocation standards
-OGC Catalogue Service 2.0.2 HTTP protocol binding (CS-W) ISO Metadata Profile
-OGC Web Processing Sevices (WPS) 1.0 + corrigenda
-OGC Web Feature Service (WFS) 2.0/ISO 19142:2010
 
+**Information viewpoint**
+**Information transfer standards**
+* ISO 19115/ISO 19139
+* OGC Geography Markup Language (GML) 3.2.1
+* OGC KML 2.2
+* OGC Filter Encoding (FE) 2.0
+* GeoRSS-Simple, GeoRSS GML
+* Web Map Context (WMC) 1.1
+* GeoPackage
 
-OGC Web Map Service (WMS) 1.3/ISO 19128:2005
-OGC Web Coverage Service (WCS) 2.0 + extensions
-Table 2 - Service invocation standards
- Information transfer and service invocation standards are intertwined.  Information content isn't useful without services to transmit and use it; conversely, invoking a service requires that underlying information be available and clear in its meeting.
+## Computation viewpoint
+## Service invocation standards
+* OGC Catalogue Service 2.0.2 HTTP protocol binding (CS-W) ISO Metadata Profile
+* OGC Web Processing Sevices (WPS) 1.0 + corrigenda
+* OGC Web Feature Service (WFS) 2.0/ISO 19142:2010
+* OGC Web Map Service (WMS) 1.3/ISO 19128:2005
+* OGC Web Coverage Service (WCS) 2.0 + extensions
+
+Information transfer and service invocation standards are intertwined.  Information content isn't useful without services to transmit and use it; conversely, invoking a service requires that underlying information be available and clear in its meeting.
+
 Information transfer standards
 Information transfer standards define content of geospatial information or its encoding for transfer between different processing systems.  In GIRM parlance, this is the information viewpoint.  information transfer standards described below rely on the Extensible Markup Language (XML) , an open, machine-readable data format. 
 Core standards 
