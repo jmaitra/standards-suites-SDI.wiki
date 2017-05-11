@@ -22,9 +22,9 @@ Successful implementation of Internet-based spatial data infrastructures require
  
 Geospatial standards-based acquisition guidance in the form of procurement language and ‘boiler plate’ templates does not readily exist across the geospatial community. This white paper is designed to facilitate description and acquisition of compatible technology for SDIs worldwide, from local to regional to national to transnational to global.  
 ________________________________________
-The core of this white paper was originally published as A Proposal for a Spatial Data Infrastructure Standards Suite: SDI 1.0, in Research and Theory in Advancing Spatial Data Infrastructure Concepts . 
+The core of this white paper was originally published as A Proposal for a Spatial Data Infrastructure Standards Suite: SDI 1.0, in [Research and Theory in Advancing Spatial Data Infrastructure Concepts](https://books.google.com/books?isbn=1589481623) . 
 
-This white paper revises Chapter 10: Standards Suites for Spatial Data Infrastructure of the SDI Cookbook (2012) .   
+This white paper revises Chapter 10: Standards Suites for Spatial Data Infrastructure of the [SDI Cookbook (2012)](http://gsdiassociation.org/images/publications/cookbooks/SDI_Cookbook_from_Wiki_2012_update.pdf) .   
 
 Enhancements include:
 * Reference to the UN-GGIM Guide to the Role of Standards in Geospatial Information Management and its companion document 
@@ -35,24 +35,24 @@ Enhancements include:
 * Addition of an informative annex on Internet organizations
 * Over 60 footnotes
 
-Problem statement
+# Problem statement
 SDI initiatives worldwide implement a variety of international standards for data and service discovery, data access, visualization, and analysis. Use of different combinations and/or versions of these standards limits interoperability between systems and initiatives. Guidance on best practices and approaches to solving these interoperability issues is critical to defining and implementing an SDI.
 This document seeks to answer the following questions: 
 •	What standards make up the SDI standards baseline?
 •	Which versions of core standards should be cited in the SDI standards baseline?
 •	What tests shall be performed to make sure that software is compliant with standards? 
-Scope and objectives
+# Scope and objectives
 This white paper identifies compatible mature geospatial standards that allow maximum technical interoperability based on general evaluation criteria. It calls this set the SDI Standards Baseline.  It also identifies supplemental standards for the SDI standards baseline.  Lastly,  it identifies candidate standards for future SDI deployments or enhancements.
-Background and rationale
+# Background and rationale
 The SDI standards baseline is intended to manage the complexity, evolution, and compatibility of available standards and their associated versions and to encourage globally compatible solutions.
-Complexity
+## Complexity
 Many standards from the information and communications technology community may be considered as part of the architecture and deployment of interoperable geospatial solutions. Selection of an appropriate technical architecture can become daunting, and independent selection of standards may lead to incompatibilities within or between SDI implementations. 
 An SDI standards baseline identifies basic capabilities in an SDI environment, with provision for identifying optional supplemental standards.
-Evolution cycles
+## Evolution cycles
 Standards evolve, based on factors such as new requirements, new technical trends, and implementation experience. Too often, these changes are rarely coordinated with changes in other normatively referenced standards. An SDI standards baseline that identifies standards and versions that work together is of great benefit to implementers, integrators, and adopters. Adapting to frequent changes in standards is expensive and subject to incompatibility. Minimizing the number and frequency of changes (especially version changes) is a goal of this document.
-Global compatibility
+## Global compatibility
 Through identification of an SDI standards baseline, software that supports one SDI can be readily deployed for another SDI. This broadens the market reach of solution providers and reduces the cost of software development through targeted support of specific standard versions.
-Standards considered
+# Standards considered
 Geospatial standards are primarily developed by the International Organization for Standardization (ISO) Technical Committee 211 (TC 211), Geographic information/Geomatics  and the Open Geospatial Consortium (OGC) . Geospatial standards development has advanced in context of the World Wide Web and its emerging standards and infrastructure. 
 Geospatial standards often depend on standards such as those of the World Wide Web Consortium (W3C)  and the Organization for the Advancement of Structured Information Standards (OASIS) , which develops e-business standards. 
 Identification of an SDI standards baseline is already a practice in SDI contexts. An SDI standards baseline allows for provider-operated services and data to be discovered, visualized, and accessed by Web browsers and software applications.
