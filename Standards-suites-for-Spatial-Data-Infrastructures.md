@@ -66,14 +66,14 @@ Given the number and versions of geospatial standards, definition of an SDI stan
 * Dependencies
 * Stability and conformance
 * Core or supplemental status
-Open standards
+## Open standards
 The OGC defines Open Standards  as standards that are:
-•	Freely and publicly available – available free of charge, with no license fees, and unencumbered by patents and other intellectual property.
-•	Nondiscriminatory – available to anyone and any organization, anytime, anywhere with no restrictions.
-•	Vendor neutral - in terms of their content and implementation concept. Open standards do not favor any vendor over another.
-•	Data neutral – independent of any data storage model or format .
-•	Defined, documented, and approved by a formal, member driven consensus process no single entity controls the standard.
-Evidence of implementation
+* Freely and publicly available – available free of charge, with no license fees, and unencumbered by patents and other intellectual property.
+* Nondiscriminatory – available to anyone and any organization, anytime, anywhere with no restrictions.
+* Vendor neutral - in terms of their content and implementation concept. Open standards do not favor any vendor over another.
+* Data neutral – independent of any data storage model or format .
+* Defined, documented, and approved by a formal, member driven consensus process no single entity controls the standard.
+## Evidence of implementation
 Many factors come into play when considering the adoption of a standard. Factors include simplicity of the standard, market need, availability of educational materials and tools, and policy guidance. Stability and maturity of a standard are equally necessary.
 Software solutions and documentation (publications, how-to guides, and workbooks) help identify mature standards. The OGC web site lists products that have implemented OGC standards. Evidence of implementation helps determine which standards and versions need to be included in the SDI standards baseline. This approach focuses on reducing costs and risks while increasing value by leveraging existing services and implementations.
 Dependencies
