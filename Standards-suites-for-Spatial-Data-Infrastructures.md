@@ -1,5 +1,6 @@
 Welcome to the standards-suites-SDI wiki!
-> Someone left the cake out in the rain | > I don't think that I can take it |'Cause it took so long to bake it | And I'll never have that recipe again | Oh no!
+> Someone left the cake out in the rain | I don't think that I can take it | 'Cause it took so long to bake it | And I'll never have that recipe again | Oh no!
+
 - McArthur Park, by Jimmy Webb
 
 Editor: Julie Binder Maitra, +1-703-648-4627 (-5 h UTC/GMT), jmaitra [at] usgs.gov
@@ -22,14 +23,17 @@ Successful implementation of Internet-based spatial data infrastructures require
 Geospatial standards-based acquisition guidance in the form of procurement language and ‘boiler plate’ templates does not readily exist across the geospatial community. This white paper is designed to facilitate description and acquisition of compatible technology for SDIs worldwide, from local to regional to national to transnational to global.  
 ________________________________________
 The core of this white paper was originally published as A Proposal for a Spatial Data Infrastructure Standards Suite: SDI 1.0, in Research and Theory in Advancing Spatial Data Infrastructure Concepts . 
-This white paper revises Chapter 10: Standards Suites for Spatial Data Infrastructure of the SDI Cookbook (2012) .   Enhancements include:
-Reference to the UN-GGIM Guide to the Role of Standards in Geospatial Information Management and its companion document 
-Updated versions of standards in the SDI standards baseline
-Addition of a section on quality considerations: service status checker; compliance testing; interoperability; and performance
-Addition of a section on APIs
-Updated bibliography (informative) that includes references to the Common Framework on Earth Observations Data and the Geospatial Interoperability Reference Architecture (GIRA), both  published in 2015.
-Addition of an informative annex on Internet organizations
-Over 60 footnotes
+
+This white paper revises Chapter 10: Standards Suites for Spatial Data Infrastructure of the SDI Cookbook (2012) .   
+
+Enhancements include:
+* Reference to the UN-GGIM Guide to the Role of Standards in Geospatial Information Management and its companion document 
+* Updated versions of standards in the SDI standards baseline
+* Addition of a section on quality considerations: service status checker; compliance testing; interoperability; and performance
+* Addition of a section on APIs
+* Updated bibliography (informative) that includes references to the Common Framework on Earth Observations Data and the Geospatial Interoperability Reference Architecture (GIRA), both  published in 2015.
+* Addition of an informative annex on Internet organizations
+* Over 60 footnotes
 
 Problem statement
 SDI initiatives worldwide implement a variety of international standards for data and service discovery, data access, visualization, and analysis. Use of different combinations and/or versions of these standards limits interoperability between systems and initiatives. Guidance on best practices and approaches to solving these interoperability issues is critical to defining and implementing an SDI.
